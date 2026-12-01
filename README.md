@@ -1,12 +1,13 @@
 # OrbitDesk Support Agent
 
-This project is an AI support assistant for a fictional SaaS product called OrbitDesk.
-It answers customer-support questions using only the supplied documentation and resolved cases.
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-FF4136)](https://github.com/langchain-ai/langgraph)
+[![Transformers](https://img.shields.io/badge/LLM-Qwen2.5%200.5B%20local-FFD21E)](https://huggingface.co/)
 
-### Video Recording Link
+A LangGraph-based support agent for a fictional SaaS product (OrbitDesk). Answers customer questions using only the supplied documentation and resolved cases — no hallucinated answers, no claims about actions outside the knowledge base.
 
-- Video URL: [ Demo Video](https://www.loom.com/share/c090f5f35b9f41a9ae6725b6d8c82ca3)
-  
+**Demo:** [loom.com/share/c090f5f35b9f41a9ae6725b6d8c82ca3](https://www.loom.com/share/c090f5f35b9f41a9ae6725b6d8c82ca3)
+
 
 ## What it does
 
@@ -24,7 +25,7 @@ It answers customer-support questions using only the supplied documentation and 
 - `models.py` - Local LLM wrapper
 - `knowledge_base/` - Primary product documentation
 - `resolved_cases.json` - Historical cases for retrieval
-- `sample_questions.json` - Demo questions for the assignment
+- `sample_questions.json` - Demo questions for testing the agent
 - `output_schema.json` - Structured response contract
 
 ## Setup
